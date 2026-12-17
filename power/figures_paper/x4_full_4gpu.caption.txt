@@ -1,0 +1,11 @@
+Apertus 1.1 4B, full-parameter fine-tuning on 4 GPUs on node002. Node: 4 x AMD Instinct MI300A (each 24 cores and one GPU). Median over 5 measured repetitions, with the lowest and highest repetition in brackets.
+(a) Power in the last 30 s of each stage, sum of the four socket sensors: idle 321 (319 to 323) W, loaded 493 (457 to 500) W, work 944 (938 to 953) W, paused 507 (328 to 605) W.
+(a) Power in the last 30 s of each stage, whole node, from the energy counter of Slurm: idle 1073 (1062 to 1077) W, loaded 1336 (1308 to 1356) W, work 1948 (1938 to 1973) W, paused 1407 (1153 to 1582) W.
+Freed power (working minus paused), sum of the four socket sensors, paused, no GPU busy (1 pause): 611 W.
+Freed power (working minus paused), sum of the four socket sensors, paused, 1 to 3 GPUs busy (4 pauses): 438 (348 to 511) W.
+Freed power (working minus paused), whole node, paused, no GPU busy (1 pause): 785 W.
+Freed power (working minus paused), whole node, paused, 1 to 3 GPUs busy (4 pauses): 537 (366 to 679) W.
+(b) Sum of the sockets around the pause. SIGSTOP follows SIGTSTP after 2.0 s. 90% of the drop is reached 3.2 s after SIGTSTP (range 2.5 to 3.6 s).
+(c) After SIGCONT the power is back at 90% after 0.4 s (range 0.2 to 0.4 s).
+In 4 of 5 pauses, 1 to 3 GPUs stayed busy for the whole pause although no process ran (GPU busy above 50% in the last 30 s). The sockets then drew 507 W, against 328 W when no GPU stayed busy.
+(b), (c): one line per repetition. Sampler at 5 Hz.

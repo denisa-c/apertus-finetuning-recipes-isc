@@ -1,0 +1,9 @@
+- model: swiss-ai/Apertus-v1.1-4B, 3,825,361,968 parameters, 24 layers, hidden size 3072, 24 attention heads, vocabulary 131,072
+- linear layers in the model: 145
+- LoRA (r=8, alpha=16, all linear layers): 11,403,264 trainable parameters, 0.298% of the model
+- full-parameter training: 3,825,361,968 trainable parameters, 100%
+- dataset: HuggingFaceH4/Multilingual-Thinking, split train, 1,000 examples, columns ['reasoning_language', 'developer', 'user', 'analysis', 'final', 'messages']
+- tokens per example with the chat template: mean 625, median 508, lowest 52, highest 32603
+- examples longer than 4,096 tokens (cut): 2
+- tokens in one pass over the data after the cut: 567,830
+- trainer defaults: optimizer OptimizerNames.ADAMW_TORCH_FUSED, weight decay 0.0, betas (0.9, 0.999), gradient clipping 1.0, epochs 3.0, ddp_timeout 1800 s, padding_free False, packing False

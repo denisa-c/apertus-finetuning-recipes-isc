@@ -1,0 +1,8 @@
+Apertus 1.1 4B, LoRA fine-tuning on 1 GPU on node002. Node: 4 x AMD Instinct MI300A (each 24 cores and one GPU). Median over 5 measured repetitions, with the lowest and highest repetition in brackets.
+(a) Power in the last 30 s of each stage, sum of the four socket sensors: idle 321 (320 to 353) W, loaded 325 (324 to 332) W, work 505 (503 to 517) W, paused 321 (319 to 336) W.
+(a) Power in the last 30 s of each stage, whole node, from the energy counter of Slurm: idle 1080 (1060 to 1128) W, loaded 1082 (1068 to 1133) W, work 1317 (1299 to 1357) W, paused 1121 (1075 to 1144) W.
+Freed power (working minus paused), sum of the four socket sensors, paused: 184 (169 to 196) W.
+Freed power (working minus paused), whole node, paused: 196 (191 to 282) W.
+(b) Sum of the sockets around the pause. SIGSTOP follows SIGTSTP after 2.0 s. 90% of the drop is reached 2.8 s after SIGTSTP (range 1.1 to 2.9 s).
+(c) After SIGCONT the power is back at 90% after 0.2 s (range 0.1 to 0.3 s).
+(b), (c): one line per repetition. Sampler at 5 Hz.

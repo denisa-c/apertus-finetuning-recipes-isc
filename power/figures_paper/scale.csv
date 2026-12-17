@@ -1,0 +1,20 @@
+level,job,nodes,freed_sockets_W,freed_node_W,freed_node_min_W,freed_node_max_W,working_node_W
+one node,"CPU job, 96 cores",1,642,923,765,992,2003
+one node,"LoRA, 1 GPU",1,182,216,191,282,1325
+one node,"LoRA, 4 GPUs",1,450,559,389,862,1993
+one node,"Full-parameter, 4 GPUs",1,469,581,366,785,1952
+prediction,"CPU job, 96 cores",1,,923,765,992,2003
+prediction,"CPU job, 96 cores",2,,1847,1529,1984,4005
+prediction,"CPU job, 96 cores",10,,9233,7647,9921,20027
+prediction,"CPU job, 96 cores",100,,92333,76472,99214,200266
+prediction,"CPU job, 96 cores",1000,,923330,764718,992139,2002656
+prediction,"LoRA, 4 GPUs",1,,770,250,1020,2017
+prediction,"LoRA, 4 GPUs",2,,1540,500,2040,4034
+prediction,"LoRA, 4 GPUs",10,,7699,2500,10200,20168
+prediction,"LoRA, 4 GPUs",100,,76993,25000,102000,201677
+prediction,"LoRA, 4 GPUs",1000,,769933,250000,1020000,2016767
+prediction,"Full-parameter, 4 GPUs",1,,710,264,962,1968
+prediction,"Full-parameter, 4 GPUs",2,,1420,528,1924,3936
+prediction,"Full-parameter, 4 GPUs",10,,7098,2640,9620,19679
+prediction,"Full-parameter, 4 GPUs",100,,70983,26400,96200,196787
+prediction,"Full-parameter, 4 GPUs",1000,,709833,264000,962000,1967867

@@ -1,0 +1,13 @@
+run,rep,pause,paused_from,pause_s,time_in_step_s,step_s,busy_gpus,which,sockets_W,sockets_without_first_60s_W,work_sockets_W,freed_sockets_W,node_W,work_node_W,freed_node_W
+campaigns/paper_pause/x3hold,0,0,hold between steps,300,62.1,21.8,0,-,320,326,987,666,1109,1980,870
+campaigns/paper_pause/x3hold,1,1,hold between steps,300,62.1,22.0,0,-,322,320,991,669,1062,2059,997
+campaigns/paper_pause/x3hold,2,2,hold between steps,300,62.1,21.8,0,-,322,322,985,662,1091,2113,1022
+campaigns/paper_pause/x3hold,3,3,hold between steps,300,62.1,21.7,0,-,323,324,985,662,1113,2069,956
+campaigns/paper_pause/x3hold,4,4,hold between steps,300,62.1,22.0,0,-,323,322,988,666,1146,2059,913
+campaigns/paper_pause/x3hold,5,5,hold between steps,300,62.2,22.0,0,-,320,327,990,670,1137,2117,981
+campaigns/paper_pause/x4hold,0,0,hold between steps,300,62.1,11.3,0,-,327,334,964,638,1115,2075,960
+campaigns/paper_pause/x4hold,1,1,hold between steps,300,62.1,11.3,0,-,323,321,959,636,1080,1843,763
+campaigns/paper_pause/x4hold,2,2,hold between steps,300,62.1,11.7,0,-,318,319,960,642,1104,1873,769
+campaigns/paper_pause/x4hold,3,3,hold between steps,300,62.1,11.2,0,-,322,322,959,637,1054,1935,881
+campaigns/paper_pause/x4hold,4,4,hold between steps,300,62.1,10.9,0,-,325,326,958,633,1112,2055,943
+campaigns/paper_pause/x4hold,5,5,hold between steps,300,62.1,11.2,0,-,321,322,960,640,1144,1888,744

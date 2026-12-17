@@ -1,3 +1,9 @@
 /Apertus-FT
 /logs
-/.deepspeed_env
+/.deepspeed_env/runs
+/wheels
+/hf_cache
+/apertus
+/.setup_pylib
+__pycache__/
+/campaigns

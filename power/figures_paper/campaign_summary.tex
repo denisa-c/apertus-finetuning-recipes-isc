@@ -1,0 +1,25 @@
+% power per state in W, from power/summarize_campaign.py
+\begin{tabular}{@{}llrrrrrr@{}}
+\toprule
+Experiment & Level & Idle & Loaded & Working & Paused & Freed & Share \\
+\midrule
+Idle node, no job & sockets & 318 & -- & -- & -- & -- & -- \\
+Idle node, no job & node & 1065 & -- & -- & -- & -- & -- \\
+X3 LoRA, 4 GPUs & sockets & 322 & 498 & 984 & 608 & 377 & 38\,\% \\
+X3 LoRA, 4 GPUs & node & 1136 & 1368 & 1993 & 1527 & 509 & 25\,\% \\
+X4 full-parameter, 4 GPUs & sockets & 321 & 493 & 944 & 507 & 444 & 47\,\% \\
+X4 full-parameter, 4 GPUs & node & 1073 & 1336 & 1948 & 1407 & 552 & 28\,\% \\
+X2 LoRA, 1 GPU & sockets & 321 & 325 & 505 & 321 & 184 & 36\,\% \\
+X2 LoRA, 1 GPU & node & 1080 & 1082 & 1317 & 1121 & 196 & 15\,\% \\
+X1 96 busy cores & sockets & 320 & 323 & 978 & 321 & 657 & 67\,\% \\
+X1 96 busy cores & node & 1060 & 1069 & 2049 & 1074 & 948 & 47\,\% \\
+X5a LoRA, 4 GPUs, short pause & sockets & 339 & -- & 972 & 467 & 505 & 52\,\% \\
+X5a LoRA, 4 GPUs, short pause & node & 1139 & -- & 1905 & 1353 & 553 & 29\,\% \\
+X5b pause past the timeout & sockets & 320 & -- & 971 & 514 & 457 & 47\,\% \\
+X5b pause past the timeout & node & -- & -- & 1982 & -- & -- & -- \\
+X5c pause of 2 h & sockets & 320 & -- & 971 & 513 & 457 & 47\,\% \\
+X5c pause of 2 h & node & 1065 & -- & 1926 & 1414 & 513 & 27\,\% \\
+X5d pause past the default timeout, timeout raised & sockets & 320 & -- & 973 & 513 & 460 & 47\,\% \\
+X5d pause past the default timeout, timeout raised & node & 1085 & -- & 1960 & 1370 & 590 & 30\,\% \\
+\bottomrule
+\end{tabular}
